@@ -26,10 +26,25 @@
 
   <link
     rel="stylesheet"
-    href="css/style.css"
+    href="css/style.css?v=7"
   >
-  <link rel="stylesheet" href="css/project.css">
+  <link rel="stylesheet" href="css/project.css?v=7">
 
+<link rel="stylesheet" href="css/experimental.css?v=10">
+<link rel="stylesheet" href="css/rayx.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "./assets/rayx/vendor/build/three.module.min.js"
+  }
+}
+</script>
+<script defer src="js/rayx-theme.js"></script>
+<link rel="modulepreload" href="js/rayx-home.js">
+<link rel="preload" as="fetch" href="assets/rayx/MARINE_XRAY.glb" crossorigin="anonymous">
+<link rel="stylesheet" href="css/portfolio-language.css">
+<script defer src="js/portfolio-language.js"></script>
+<link rel="stylesheet" href="css/responsive-safety.css">
 </head>
 
 <body>
@@ -153,23 +168,19 @@
 
     <section
       id="home"
-      class="hero"
+      class="hero rayx-preview"
     >
 
-      <div
-        class="hero-rings"
-        aria-hidden="true"
-      >
-
-        <span class="ring ring-1"></span>
-        <span class="ring ring-2"></span>
-
-      </div>
+      
 
 
       <!-- NOME -->
 
-      <div class="hero-content">
+      <div id="rayx-stage">
+    <canvas aria-label="Modello interattivo MARINE X-RAY"></canvas>
+    <p>Caricamento modello 3D...</p>
+</div>
+<div class="hero-content">
 
         <h1 class="hero-name">
 
@@ -179,8 +190,10 @@
         </h1>
 
         <p class="hero-role">
-          AI / CGI &amp; 3D / ART DIRECTION &amp; ADV / VISUAL &amp; PRODUCT DESIGN
-        </p>
+CGI &amp; 3D / MOTION &amp; INTERACTIVE VISUALS<br>
+ART DIRECTION &amp; ADV / VISUAL &amp; PRODUCT DESIGN<br>
+WEB DESIGN / CREATIVE CODING / AI
+</p>
 
       </div>
 
@@ -221,7 +234,52 @@
 
 
       <!-- =================================================
-           PROJECT 01 — MAGMA
+           PROJECT 01 — DRIFT IMPULSE
+      ================================================== -->
+      <div class="project-wrap" id="project-drift-impulse">
+        <article class="project">
+          <div class="project-inner">
+            <span class="project-number">01</span>
+            <div class="project-media">
+              <a href="project-drift-impulse/drift-impulse.html"
+                style="display:block;width:100%;height:100%;">
+                <img src="project-drift-impulse/poster.webp"
+                  alt="DRIFT IMPULSE — Composizione audiovisiva" width="612" height="344"
+                  loading="lazy" decoding="async">
+              </a>
+            </div>
+            <div class="project-info">
+              <a class="project-title" data-project="drift-impulse"
+                href="project-drift-impulse/drift-impulse.html">DRIFT IMPULSE</a>
+              <p class="project-desc">Creative Coding / Audio-Reactive Visuals / TouchDesigner</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- =================================================
+           PROJECT 02 — TR-3
+      ================================================== -->
+      <div class="project-wrap" id="project-tr3">
+        <article class="project">
+          <div class="project-inner">
+            <span class="project-number">02</span>
+            <div class="project-media" style="background:#F5F5F3;">
+              <a href="project-tr3/tr3.html" style="display:block;width:100%;height:100%;">
+                <img src="project-tr3/poster.png" alt="TR-3 — Composizione audiovisiva" width="540" height="675" loading="lazy" decoding="async" style="object-fit:contain;">
+              </a>
+            </div>
+            <div class="project-info">
+              <a class="project-title" data-project="tr3" href="project-tr3/tr3.html">TR-3</a>
+              <p class="project-desc">Art Direction / Motion Design / 3D &amp; CGI / After Effects</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+
+      <!-- =================================================
+           PROJECT 02 — MAGMA
       ================================================== -->
 
       <div class="project-wrap">
@@ -231,7 +289,7 @@
           <div class="project-inner">
 
             <span class="project-number">
-              01
+              03
             </span>
 
 
@@ -270,7 +328,7 @@
 
 
       <!-- =================================================
-           PROJECT 02
+           PROJECT 03
       ================================================== -->
 
       <div class="project-wrap">
@@ -280,7 +338,7 @@
           <div class="project-inner">
 
             <span class="project-number">
-              02
+              04
             </span>
 
             <div class="project-media">
@@ -317,7 +375,7 @@
 
 
       <!-- =================================================
-           PROJECT 03
+           PROJECT 04
       ================================================== -->
 
       <div class="project-wrap">
@@ -327,7 +385,7 @@
           <div class="project-inner">
 
             <span class="project-number">
-              03
+              05
             </span>
 
             <div class="project-media">
@@ -364,7 +422,7 @@
 
 
       <!-- =================================================
-           PROJECT 04
+           PROJECT 05
       ================================================== -->
 
       <div class="project-wrap">
@@ -374,7 +432,7 @@
           <div class="project-inner">
 
             <span class="project-number">
-              04
+              06
             </span>
 
             <div class="project-media">
@@ -411,7 +469,7 @@
 
 
       <!-- =================================================
-           PROJECT 05
+           PROJECT 06
       ================================================== -->
 
       <div class="project-wrap">
@@ -421,7 +479,7 @@
           <div class="project-inner">
 
             <span class="project-number">
-              05
+              07
             </span>
 
             <div class="project-media">
@@ -459,7 +517,7 @@
       <div class="project-wrap">
         <article class="project">
           <div class="project-inner">
-            <span class="project-number">06</span>
+            <span class="project-number">08</span>
             <div class="project-media">
 
               <a href="6-project-touchdesign/touchdesign.html"
@@ -482,7 +540,7 @@
       <div class="project-wrap">
         <article class="project">
           <div class="project-inner">
-            <span class="project-number">07</span>
+            <span class="project-number">09</span>
             <div class="project-media" data-project-media="monster">
               <video data-project-preview autoplay muted loop playsinline preload="none" width="1634" height="1034"
                 data-src="7-project-monster/video/Monster_ADV_Lime_Complete_H264.mp4"
@@ -643,7 +701,7 @@
             <ul class="language-list" role="list">
               <li><span class="language-name">Italiano</span> · Madrelingua</li>
               <li><span class="language-name">Spagnolo</span> · C1</li>
-              <li><span class="language-name">Inglese</span> · A2</li>
+              <li><span class="language-name">Inglese</span> · B2</li>
             </ul>
 
           </div>
@@ -732,6 +790,22 @@
   <script src="js/script.js"></script>
   <script src="js/project-videos.js"></script>
 
+<script src="js/experimental.js?v=9"></script>
+<script type="module">
+const stage = document.getElementById('rayx-stage');
+function start() {
+    const observer = new IntersectionObserver(([entry]) => {
+        if (!entry.isIntersecting) return;
+        observer.disconnect();
+        import('./js/rayx-home.js').catch(error => {
+            stage.querySelector('p').textContent = 'Modello 3D non disponibile';
+            console.error('MARINE X-RAY:', error);
+        });
+    });
+    observer.observe(stage);
+}
+start();
+</script>
 </body>
 
 </html>

@@ -1,0 +1,55 @@
+:root {
+    --portfolio-safe-inline:clamp(20px,4vw,48px);
+}
+
+main img,
+main video {
+    max-inline-size:100%;
+}
+
+.project-inner {
+    max-inline-size:calc(100vw - 2*var(--portfolio-safe-inline)) !important;
+}
+
+.project-media {
+    max-inline-size:100%;
+}
+
+.project-info,
+.project-notes,
+.hero-content,
+.about-content,
+.contact-content {
+    overflow-wrap:anywhere;
+}
+
+#home .hero-content {
+    max-inline-size:calc(100vw - 2*var(--portfolio-safe-inline));
+}
+
+@media (max-width:900px),(hover:none),(pointer:coarse) {
+    .mobile-menu a,
+    .mobile-nav a,
+    .menu-overlay a,
+    .mobile-link,
+    .mobile-nav-link,
+    a[data-nav]:not(.logo) {
+        transform-origin:left center !important;
+        margin-inline-start:clamp(8px,2vw,14px) !important;
+        max-inline-size:calc(100vw - 60px);
+    }
+
+    .project-inner {
+        max-inline-size:calc(100vw - 2*clamp(22px,6vw,42px)) !important;
+    }
+}
+
+@media (max-width:400px) {
+    .mobile-menu a,
+    .mobile-nav a,
+    .menu-overlay a,
+    .mobile-link,
+    .mobile-nav-link {
+        font-size:clamp(30px,9vw,38px) !important;
+    }
+}

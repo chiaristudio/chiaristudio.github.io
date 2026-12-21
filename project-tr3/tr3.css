@@ -1,0 +1,12 @@
+.tr3-gallery { gap: clamp(18px, 3vw, 35px); }
+.tr3-heading { padding-top: clamp(12px, 3vw, 40px); }
+.tr3-heading h1 { font-size: clamp(2.4rem, 5.4vw, 5rem); font-weight: 500; line-height: .96; letter-spacing: -.06em; margin-bottom: 12px; }
+.tr3-heading p { font-size: clamp(10px, 1.1vw, 13px); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.tr3-video { width: min(100%, 560px); margin-inline: auto; background: #111; }
+.tr3-video video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: contain; }
+.tr3-play { display: flex; align-items: center; justify-content: center; gap: 12px; height: 48px; width: auto; max-width: calc(100% - 24px); padding: 0 20px; border: 1px solid rgba(255,255,255,.55); border-radius: 30px; background: rgba(15,15,15,.74); color: #fff; }
+.tr3-play strong { font-size: 10px; white-space: nowrap; letter-spacing: .09em; font-weight: 500; }
+.tr3-play[hidden], .tr3-status[hidden] { display: none; }
+.tr3-play:disabled { opacity: .7; cursor: wait; }
+.tr3-status, .tr3-noscript { padding: 14px; color: #fff; font-size: 13px; }
+@media (max-width: 700px) { .tr3-heading { padding-top: 6px; } .tr3-play { height: 44px; padding: 0 15px; } .tr3-play strong { font-size: 9px; } }

@@ -1,0 +1,45 @@
+ .works{display:block;padding-inline:0;overflow:hidden}.works-intro{padding-inline:clamp(20px,4vw,60px);margin-bottom:70px}.works .project-wrap{display:grid;place-items:center;min-height:0;height:auto;padding:clamp(35px,8vh,90px) 0; width:100%;}.works .project{position:relative;top:auto;width:100%;height:auto;display:flex;justify-content:center;transform:none;opacity:1;will-change:auto}.works .project-inner{position:relative;width:min(43vw,680px,85vh);min-height:0;padding:0;transform:scale(var(--scale,.63));opacity:var(--opacity,.45);filter:blur(var(--blur,1px));transition:transform .38s ease,opacity .38s,filter .38s;transform-origin:center center}.works .project-number{position:absolute;left:auto;right:calc(100% + clamp(12px,2vw,32px));top:0;font-size:clamp(24px,5vw,76px);font-weight:400;line-height:1;letter-spacing:-.05em;opacity:0;transition:opacity .25s}.works .project-media{width:100%;height:auto;min-height:0;aspect-ratio:1.7;margin:0;border-radius:0;overflow:hidden}.works .project-media img,.works .project-media video{width:100%;height:100%;object-fit:cover}.works .project-info{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;margin:0;padding-top:12px;opacity:0;transition:opacity .25s;text-align:center}.works .project-title{font-size:clamp(15px,2vw,30px);text-align:center}.works .project-desc{text-align:center;font-size:10px}.works .is-active .project-number,.works .is-active .project-info{opacity:1}.works .is-active .project-inner{--scale:1;--opacity:1;--blur:0px}.works .project-media:hover img{transform:scale(1.025)}#tracking-frame{position:fixed;top:0;left:0;z-index:90;pointer-events:none;opacity:0;transition:opacity .15s}#tracking-frame i{position:absolute;width:13px;height:13px;border:1px solid #111}#tracking-frame i:nth-child(1){top:0;left:0;border-right:0;border-bottom:0}#tracking-frame i:nth-child(2){top:0;right:0;border-left:0;border-bottom:0}#tracking-frame i:nth-child(3){bottom:0;left:0;border-right:0;border-top:0}#tracking-frame i:nth-child(4){bottom:0;right:0;border-left:0;border-top:0}#thermal-cursor{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:10000}@media(max-width:700px){.works .project-inner{width:62vw}.works .project-number{font-size:clamp(22px,6vw,42px);right:calc(100% + 9px)}.works .project-wrap{padding:42px 0}.works .project-desc{font-size:8px}}@media(prefers-reduced-motion:reduce){.works .project-inner{transition:none;transform:none;filter:none;opacity:1}.works .project-number,.works .project-info{opacity:1}#tracking-frame,#thermal-cursor{display:none}}
+
+/* V6: fixed row geometry; continuous scroll-driven visual state. */
+.works .project-wrap,.works .project-wrap.is-active,.works .project-wrap:not(.is-active){padding:0;margin:0;min-height:0;height:clamp(240px,36vw,510px);display:grid;align-items:center;}
+.works .project-inner{width:min(46vw,700px,76vh);transform:scale(var(--scale,.55));opacity:var(--opacity,.55);filter:blur(var(--blur,1.4px));transition:none;}
+.works .is-active .project-inner{--scale:1;--opacity:1;--blur:0px;}
+.works .project-number{font-size:clamp(32px,6vw,88px);opacity:var(--meta,0);transition:none;}
+.works .project-info{opacity:var(--meta,0);transition:none;}
+.works .is-active .project-number,.works .is-active .project-info{opacity:var(--meta,1);}
+.works .project-title{font-size:clamp(19px,2.4vw,36px);}
+.works .project-desc{font-size:clamp(10px,1vw,13px);}
+.hero-rings{display:none!important;}
+.hero .hero-name{font-size:clamp(2.6rem,6.5vw,6rem)!important;}
+.section-heading h2,.contact-heading h2,.works-intro h2{font-size:clamp(2rem,4vw,4rem)!important;}
+@media(max-width:700px){.works .project-inner{width:68vw}.works .project-wrap,.works .project-wrap.is-active,.works .project-wrap:not(.is-active){height:clamp(210px,62vw,340px)}.works .project-number{font-size:clamp(24px,6vw,42px);right:calc(100% + 9px)}.works .project-title{font-size:clamp(16px,4vw,24px)}.hero .hero-name{font-size:clamp(2.5rem,9vw,4rem)!important;}}
+@media(prefers-reduced-motion:reduce){.works .project-inner{transform:none;filter:none;opacity:1}.works .project-number,.works .project-info{opacity:1!important}}
+
+/* V7: scroll interpolation is handled only by JS; no hover-driven active switching. */
+.works .project-inner{transition:none!important;transform:scale(var(--scale,.53));}
+.works .project-number,.works .project-info{opacity:var(--meta,0);transition:none!important;}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+.main-nav .nav-link,.mobile-menu a{display:inline-block;transform-origin:center;transition:scale .32s cubic-bezier(.2,.75,.25,1),opacity .32s ease!important;}
+.main-nav .nav-link:hover,.mobile-menu a:hover{scale:1.20!important;opacity:1!important;}
+.main-nav .nav-link:active,.mobile-menu a:active{scale:1.04!important;}
+}
+@media(prefers-reduced-motion:reduce){.works .project-inner{transform:none!important;filter:none!important;opacity:1!important}.works .project-number,.works .project-info{opacity:1!important}}
+
+/* V8: subtle continuous motion, no dramatic zoom. */
+.works .project-inner{transform:scale(var(--scale,.90));opacity:var(--opacity,.86);filter:blur(var(--blur,.65px));}
+.works .project-media:hover img,.works .project-media:hover video{transform:scale(1.015);}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.main-nav .nav-link:hover,.mobile-menu a:hover{scale:1.20!important;}}
+@media(prefers-reduced-motion:reduce){.works .project-inner{transform:none!important;filter:none!important;opacity:1!important}}
+
+/* V9: no competing CSS animation or snap; fixed geometry. */
+html,body,.works{scroll-snap-type:none!important;}
+.works .project-wrap{scroll-snap-align:none!important;}
+.works .project-inner{transition:none!important;will-change:transform,opacity,filter;}
+.works .project-info{min-height:0;}
+.works .project-media a:hover{scale:1!important;}
+.works .project-media:hover img,.works .project-media:hover video{transform:scale(1.015);}
+
+/* V10: typography only */
+.hero .hero-name{font-size:clamp(2.9rem,7.3vw,6.7rem)!important;}
+#about .section-heading h2,#contact .section-heading h2{font-size:clamp(2.25rem,4.5vw,4.5rem)!important;}
+@media(max-width:700px){.hero .hero-name{font-size:clamp(2.8rem,10vw,4.5rem)!important;}}

@@ -142,3 +142,16 @@
     min-width: 44px;
   }
 }
+
+
+/* Persistent, subtle hover zoom; independent of existing transforms. */
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  :is(a,button,[role="button"],summary,input[type="submit"],input[type="button"]){transition:scale .22s ease, color .22s ease, opacity .22s ease;transform-origin:center;}
+  :is(a,button,[role="button"],summary,input[type="submit"],input[type="button"]):hover{scale:1.045;}
+  a.project-title, a.logo, a.nav-link{display:inline-block;}
+  .project-media a:hover{scale:1;}
+  .project-media :is(img,video){transition:transform .35s ease;}
+  .project-media:hover :is(img,video){transform:scale(1.045);}
+}
+
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){a,button,[role="button"],summary{transition:scale .28s cubic-bezier(.2,.8,.2,1),color .2s,opacity .2s!important;transform-origin:center;}a:hover,button:hover,[role="button"]:hover,summary:hover{scale:1.07!important;}a:active,button:active{scale:.98!important;} .nav-link,.logo,.project-title,.mobile-menu a{display:inline-block;} .project-media a:hover{scale:1!important;} .project-media img,.project-media video{transition:transform .35s ease;} .project-media:hover img,.project-media:hover video{transform:scale(1.045);}}
