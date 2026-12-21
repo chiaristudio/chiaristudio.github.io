@@ -181,5 +181,6 @@ renderer.setAnimationLoop(t=>{
     if(!dragging&&!reduce.matches)
         pivot.rotateOnWorldAxis(axis,dt*.26);
     renderer.render(scene,camera);
+    if (!stage.classList.contains('rayx-ready')) stage.classList.add('rayx-ready');
     hud.draw(t);
 });

@@ -4,6 +4,11 @@
 <head>
 
   <meta charset="UTF-8">
+<!-- RAYX EARLY LOADING -->
+<link rel="preload" as="fetch" href="assets/rayx/MARINE_XRAY.glb" crossorigin="anonymous">
+<link rel="preload" as="image" href="assets/rayx/rayx-poster.webp" fetchpriority="high">
+<link rel="preload" as="fetch" href="assets/rayx/vendor/examples/jsm/libs/draco/gltf/draco_wasm_wrapper.js" crossorigin="anonymous">
+<link rel="preload" as="fetch" href="assets/rayx/vendor/examples/jsm/libs/draco/gltf/draco_decoder.wasm" crossorigin="anonymous">
 
   <meta
     name="viewport"
@@ -31,7 +36,7 @@
   <link rel="stylesheet" href="css/project.css?v=7">
 
 <link rel="stylesheet" href="css/experimental.css?v=10">
-<link rel="stylesheet" href="css/rayx.css">
+<link rel="stylesheet" href="css/rayx.css?v=20261221-171408">
 <script type="importmap">
 {
   "imports": {
@@ -39,12 +44,21 @@
   }
 }
 </script>
+<link rel="modulepreload" href="assets/rayx/vendor/build/three.core.min.js">
+<link rel="modulepreload" href="assets/rayx/vendor/build/three.module.min.js">
+<link rel="modulepreload" href="assets/rayx/vendor/examples/jsm/loaders/GLTFLoader.js">
+<link rel="modulepreload" href="assets/rayx/vendor/examples/jsm/loaders/DRACOLoader.js">
+<link rel="modulepreload" href="assets/rayx/vendor/examples/jsm/utils/BufferGeometryUtils.js">
+<link rel="modulepreload" href="js/rayx-hud.js">
 <script defer src="js/rayx-theme.js"></script>
-<link rel="modulepreload" href="js/rayx-home.js">
-<link rel="preload" as="fetch" href="assets/rayx/MARINE_XRAY.glb" crossorigin="anonymous">
+<link rel="modulepreload" href="js/rayx-home.js?v=20261221-171408">
+
 <link rel="stylesheet" href="css/portfolio-language.css">
 <script defer src="js/portfolio-language.js"></script>
-<link rel="stylesheet" href="css/responsive-safety.css">
+<link rel="stylesheet" href="css/responsive-safety.css?v=20261221172403">
+
+
+
 </head>
 
 <body>
@@ -177,6 +191,7 @@
       <!-- NOME -->
 
       <div id="rayx-stage">
+    <img class="rayx-poster" src="assets/rayx/rayx-poster.webp" alt="" decoding="async" fetchpriority="high" onload="this.parentElement.classList.add('rayx-poster-loaded')">
     <canvas aria-label="Modello interattivo MARINE X-RAY"></canvas>
     <p>Caricamento modello 3D...</p>
 </div>
@@ -793,18 +808,10 @@ WEB DESIGN / CREATIVE CODING / AI
 <script src="js/experimental.js?v=9"></script>
 <script type="module">
 const stage = document.getElementById('rayx-stage');
-function start() {
-    const observer = new IntersectionObserver(([entry]) => {
-        if (!entry.isIntersecting) return;
-        observer.disconnect();
-        import('./js/rayx-home.js').catch(error => {
-            stage.querySelector('p').textContent = 'Modello 3D non disponibile';
-            console.error('MARINE X-RAY:', error);
-        });
-    });
-    observer.observe(stage);
-}
-start();
+import('./js/rayx-home.js?v=20261221-171408').catch(error => {
+    stage.querySelector('p').textContent = 'Modello 3D non disponibile';
+    console.error('MARINE X-RAY:', error);
+});
 </script>
 </body>
 

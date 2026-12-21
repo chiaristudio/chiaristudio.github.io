@@ -53,3 +53,30 @@ main video {
         font-size:clamp(30px,9vw,38px) !important;
     }
 }
+/* Preserve the menu surface when the RayX theme is dark. */
+html.rayx-dark #mobile-menu {
+    background:var(--bg)!important;
+    color:var(--text)!important;
+}
+html.rayx-dark #mobile-menu a {
+    color:var(--text)!important;
+    -webkit-text-fill-color:var(--text)!important;
+    mix-blend-mode:normal!important;
+}
+/* RAYX MENU MATCH */
+html #mobile-menu {
+    background: var(--bg) !important;
+    color: var(--text) !important;
+    mix-blend-mode: normal !important;
+}
+html #mobile-menu a {
+    background: transparent !important;
+    color: var(--text) !important;
+    -webkit-text-fill-color: var(--text) !important;
+    mix-blend-mode: normal !important;
+}
+html.rayx-dark #home .scroll-line,
+html.rayx-dark #home .scroll-dot {
+    background: var(--text) !important;
+    mix-blend-mode: normal !important;
+}

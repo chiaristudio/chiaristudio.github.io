@@ -282,3 +282,25 @@
         animation: none;
     }
 }
+/* RAYX instant preview: identical geometry, temporary static fallback. */
+#rayx-stage > .rayx-poster {
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    max-width:100%;
+    object-fit:contain;
+    object-position:center;
+    pointer-events:none;
+    z-index:1;
+    filter:none!important;
+}
+html.rayx-dark #rayx-stage > .rayx-poster {
+    filter:brightness(0) invert(96%)!important;
+}
+#rayx-stage.rayx-ready > .rayx-poster {
+    visibility:hidden;
+}
+#rayx-stage.rayx-poster-loaded > p {
+    visibility:hidden;
+}
