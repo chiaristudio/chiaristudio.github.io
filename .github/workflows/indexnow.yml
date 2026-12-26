@@ -17,7 +17,7 @@ jobs:
     steps:
       - name: Verify published sitemap and submit URLs
         env:
-          SITE_BASE: https://chiaristudioss.github.io/portfolio/
+          SITE_BASE: https://chiaristudio.github.io/
           INDEXNOW_KEY: 2bd6f374b8fbe1b4b574f669f524e7d0
         run: |
           python3 - <<'PY'
